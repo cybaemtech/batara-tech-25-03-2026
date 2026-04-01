@@ -22,10 +22,10 @@ const ContactSection = () => {
             <div className="w-8 h-0.5 bg-primary" />
           </div>
           <h2 className="font-display text-3xl md:text-4xl font-extrabold text-primary-foreground mb-4">
-            DISCUSS YOUR PROBLEM STATEMENT
+            GOT AN ENGINEERING CHALLENGE? LET'S CRACK IT.
           </h2>
           <p className="text-primary-foreground/70 max-w-lg mx-auto text-[15px]">
-            Share your engineering challenge. We respond within 4 hours with a preliminary assessment.
+            Share your toughest problem — our engineers respond within 4 hours with a hands-on preliminary assessment.
           </p>
         </motion.div>
 
@@ -35,7 +35,6 @@ const ContactSection = () => {
           viewport={{ once: true }}
           className="bg-primary-foreground/10 border border-primary-foreground/10 rounded-xl p-5 sm:p-8 md:p-10"
         >
-          {/* Client type toggle */}
           <div className="flex gap-2 mb-8">
             {(["b2b", "d2c"] as const).map((type) => (
               <button
@@ -81,9 +80,9 @@ const ContactSection = () => {
             <p className="font-mono text-[10px] text-primary-foreground/60 tracking-wider">
               SLA: 4-hour initial response · 6-hour approval window
             </p>
-            <button className="group inline-flex items-center gap-3 px-7 py-3 bg-primary text-primary-foreground text-sm font-semibold rounded hover:bg-accent-orange-2 hover:shadow-[0_8px_24px_hsl(0_78%_48%/0.35)] transition-all">
+            <button className="group inline-flex items-center gap-3 px-7 py-3 bg-primary text-primary-foreground text-sm font-semibold rounded hover:brightness-110 hover:shadow-[0_8px_24px_hsl(214_72%_37%/0.35)] transition-all">
               <Send className="w-4 h-4" />
-              Submit Problem Statement
+              Submit
               <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
             </button>
           </div>
