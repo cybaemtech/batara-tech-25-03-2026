@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Menu, X, ChevronDown } from "lucide-react";
-import { Link, NavLink } from "react-router-dom";
+import { Link, NavLink, useNavigate, useLocation } from "react-router-dom";
 
 const WA_LINK = "https://wa.me/918105111599";
 
@@ -33,6 +33,21 @@ const Navbar = () => {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [mobileIndustriesOpen, setMobileIndustriesOpen] = useState(false);
   const [mobileServicesOpen, setMobileServicesOpen] = useState(false);
+  const navigate = useNavigate();
+  const location = useLocation();
+
+  const handleRequestPrototype = (e: React.MouseEvent) => {
+    e.preventDefault();
+    setMobileOpen(false);
+    if (location.pathname === "/") {
+      document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" });
+    } else {
+      navigate("/");
+      setTimeout(() => {
+        document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" });
+      }, 100);
+    }
+  };
 
   return (
     <nav className="fixed top-0 left-0 right-0 z-[100] flex items-center justify-between px-6 lg:px-10 h-[76px] bg-card/95 backdrop-blur-xl border-b border-border">
@@ -105,14 +120,12 @@ const Navbar = () => {
           <WhatsAppIcon />
           WhatsApp Us
         </a>
-        <a
-          href={WA_LINK}
-          target="_blank"
-          rel="noopener noreferrer"
+        <button
+          onClick={handleRequestPrototype}
           className="flex items-center gap-2 px-5 py-2 bg-primary rounded text-primary-foreground text-[13px] font-semibold tracking-wide hover:brightness-110 hover:-translate-y-px hover:shadow-[0_6px_20px_hsl(214_72%_37%/0.35)] transition-all"
         >
           Request Prototype
-        </a>
+        </button>
       </div>
 
       <button className="lg:hidden text-foreground" onClick={() => setMobileOpen(!mobileOpen)}>
@@ -179,14 +192,12 @@ const Navbar = () => {
               <WhatsAppIcon />
               WhatsApp Us
             </a>
-            <a
-              href={WA_LINK}
-              target="_blank"
-              rel="noopener noreferrer"
+            <button
+              onClick={handleRequestPrototype}
               className="flex items-center justify-center gap-2 px-4 py-3 bg-primary rounded text-primary-foreground text-sm font-semibold"
             >
               Request Prototype
-            </a>
+            </button>
           </div>
         </div>
       )}

@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { ArrowRight, ChevronDown } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 
 const HeroSection = () => {
   return (
@@ -69,13 +69,6 @@ const HeroSection = () => {
             <span className="absolute inset-0 bg-gradient-to-br from-white/10 to-transparent" />
             <span className="relative">Discuss Your Problem Statement</span>
             <ArrowRight className="w-4 h-4 relative group-hover:translate-x-1 transition-transform" />
-          </a>
-          <a
-            href="#process"
-            className="inline-flex items-center gap-3 px-7 py-4 border border-foreground/15 text-light text-sm font-medium tracking-wide rounded hover:border-foreground/35 hover:bg-foreground/5 hover:text-foreground transition-all"
-          >
-            <ChevronDown className="w-4 h-4" />
-            View Our Process
           </a>
         </motion.div>
       </div>
