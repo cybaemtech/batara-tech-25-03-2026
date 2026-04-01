@@ -371,10 +371,10 @@ const Services = () => {
       <section className="relative z-[1] py-14 md:py-20 px-4 sm:px-8 md:px-16">
         <motion.div {...fadeUp} className="max-w-3xl mx-auto text-center">
           <h2 className="font-display text-2xl md:text-3xl font-extrabold text-foreground mb-4">
-            Ready to See Your Problem Statement Perfectly Engineered?
+            Got a Problem No One Else Could Solve? Bring It to Us.
           </h2>
           <p className="text-silver text-[15px] mb-8">
-            Submit your specifications or initiate a project conversation directly.
+            Whether it's a tough tolerance, a complex assembly, or a full production challenge — drop your problem statement and our engineers will have a plan within 4 hours.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <button

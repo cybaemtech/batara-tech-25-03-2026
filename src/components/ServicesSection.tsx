@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
-import { Wrench, Box, Flame, Settings } from "lucide-react";
+import { Wrench, Box, Flame, Settings, ArrowRight } from "lucide-react";
+import { Link } from "react-router-dom";
 
 const capabilities = [
   {
@@ -83,17 +84,22 @@ const ServicesSection = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: i * 0.1 }}
-              className="bg-accent/80 border border-primary-foreground/10 rounded-lg p-6 hover:border-primary/30 transition-colors"
             >
-              <div className="flex items-start gap-4">
-                <div className="w-12 h-12 rounded-lg bg-primary/10 border border-primary/20 flex items-center justify-center shrink-0">
+              <Link
+                to="/services"
+                className="group flex items-start gap-4 bg-accent/80 border border-primary-foreground/10 rounded-lg p-6 hover:border-primary/50 hover:bg-accent/60 hover:-translate-y-0.5 hover:shadow-[0_8px_24px_hsl(var(--primary)/0.15)] transition-all block"
+              >
+                <div className="w-12 h-12 rounded-lg bg-primary/10 border border-primary/20 flex items-center justify-center shrink-0 group-hover:bg-primary/20 transition-colors">
                   <cap.icon className="w-5 h-5 text-accent-orange-2" />
                 </div>
-                <div>
-                  <h3 className="font-display font-bold text-primary-foreground text-lg mb-1">{cap.title}</h3>
+                <div className="flex-1">
+                  <div className="flex items-center justify-between mb-1">
+                    <h3 className="font-display font-bold text-primary-foreground text-lg">{cap.title}</h3>
+                    <ArrowRight className="w-4 h-4 text-primary-foreground/40 group-hover:text-primary group-hover:translate-x-1 transition-all" />
+                  </div>
                   <p className="text-primary-foreground/70 text-sm leading-relaxed">{cap.desc}</p>
                 </div>
-              </div>
+              </Link>
             </motion.div>
           ))}
         </div>

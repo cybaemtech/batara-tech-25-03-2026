@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Menu, X, ChevronDown } from "lucide-react";
+import { Menu, X, ChevronDown, Shield } from "lucide-react";
 import { Link, NavLink, useNavigate, useLocation } from "react-router-dom";
 
 const WA_LINK = "https://wa.me/918105111599";
@@ -124,6 +124,7 @@ const Navbar = () => {
           onClick={handleRequestPrototype}
           className="flex items-center gap-2 px-5 py-2 bg-primary rounded text-primary-foreground text-[13px] font-semibold tracking-wide hover:brightness-110 hover:-translate-y-px hover:shadow-[0_6px_20px_hsl(214_72%_37%/0.35)] transition-all"
         >
+          <Shield className="w-3.5 h-3.5" />
           Request Prototype
         </button>
       </div>
@@ -196,6 +197,7 @@ const Navbar = () => {
               onClick={handleRequestPrototype}
               className="flex items-center justify-center gap-2 px-4 py-3 bg-primary rounded text-primary-foreground text-sm font-semibold"
             >
+              <Shield className="w-4 h-4" />
               Request Prototype
             </button>
           </div>

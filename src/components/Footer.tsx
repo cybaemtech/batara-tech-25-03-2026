@@ -30,7 +30,7 @@ const Footer = () => {
           )}
         </div>
         <div className="font-mono text-[10px] text-silver tracking-wider text-center md:text-right space-y-1">
-          <p>© 2025 Batara Techno Solutions. All rights reserved.</p>
+          <p>© 2026 Batara Techno Solutions. All rights reserved.</p>
           <p>
             Designed by{" "}
             <a
